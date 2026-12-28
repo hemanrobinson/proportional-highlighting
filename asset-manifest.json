@@ -1,15 +1,17 @@
 {
   "files": {
     "main.css": "/proportional-highlighting/static/css/main.114660e1.css",
-    "main.js": "/proportional-highlighting/static/js/main.b84061fa.js",
+    "main.js": "/proportional-highlighting/static/js/main.2f45fb0e.js",
     "static/media/few.jpg": "/proportional-highlighting/static/media/few.ec2ad1ace48286af1ce3.jpg",
+    "static/media/fig02.png": "/proportional-highlighting/static/media/fig02.7fbe701575184e7a5540.png",
+    "static/media/fig01.png": "/proportional-highlighting/static/media/fig01.ff564466d3f318cbbcc3.png",
     "index.html": "/proportional-highlighting/index.html",
     "static/media/github.svg": "/proportional-highlighting/static/media/github.6fa18895f6e6c7772cab7049f7e05f59.svg",
     "main.114660e1.css.map": "/proportional-highlighting/static/css/main.114660e1.css.map",
-    "main.b84061fa.js.map": "/proportional-highlighting/static/js/main.b84061fa.js.map"
+    "main.2f45fb0e.js.map": "/proportional-highlighting/static/js/main.2f45fb0e.js.map"
   },
   "entrypoints": [
     "static/css/main.114660e1.css",
-    "static/js/main.b84061fa.js"
+    "static/js/main.2f45fb0e.js"
   ]
 }
