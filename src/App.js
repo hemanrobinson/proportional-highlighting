@@ -4,6 +4,8 @@ import Matrix from './Matrix';
 import './App.css';
 import github from './github.svg';
 import few from './few.jpg';
+import fig01 from './fig01.png';
+import fig02 from './fig02.png';
 
 // Application:  Proportional Highlighting
 const App = () => {
@@ -30,16 +32,19 @@ const App = () => {
             <div className="Description">
                 <h1>Proportional Highlighting&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/hemanrobinson/proportional-highlighting/"><img className="icon" title="Code Shared on GitHub" alt="Code Shared on GitHub" src={github}/></a></h1>
                 <p>
-                The technique of highlighting linked views was originally focused on scatter plots in which each point displayed one row of data (Newton, 1978; McDonald, 1982; Becker and Cleveland, 1987; Stuetzle, 1987). Visualizations of aggregated data, such as bar charts and histograms, can support this technique through proportional highlighting.
+                The technique of highlighting linked views was originally focused on scatter plots in which each point displayed one row of data (Newton, 1978; McDonald, 1982; Becker and Cleveland, 1987; Stuetzle, 1987). Visualizations of aggregated data, such as bar charts and histograms, can support this technique through <strong><em>proportional highlighting</em></strong>. In the example below, the darkened portions of the bars represent selected rows, so that the bars show the proportions of selected rows to all rows.
+                </p>
+                <p className="center">
+                    <img title="Proportional Highlighting in a Bar Chart" alt="Proportional Highlighting in a Bar Chart" src={fig01} className="border"/>
+                </p>
+                <p>
+                Development of a new web-based visualization framework provided an opportunity to explore this design space. The contributions of this study are a set of general design principles for proportional highlighting and specific design patterns for visualizations used in business applications. Design patterns include the line plot and box plot described by <a href="http://www.perceptualedge.com/">Stephen Few</a> (2016) as <a href="https://www.perceptualedge.com/blog/?p=2258">outstanding problems</a>.
                 </p>
                 <p className="center">
                     <a href="http://www.perceptualedge.com/"><img title="Stephen Few" alt="Stephen Few" src={few}/></a>
                 </p>
                 <p>
-                <a href="http://www.perceptualedge.com/">Stephen Few</a> wrote one of the best <a href="https://www.perceptualedge.com/articles/visual_business_intelligence/coordinated_highlighting_in_context.pdf">explanations</a> of proportional highlighting, suggested design patterns, and argued strongly for the technique: “It’s hard to imagine a situation when proportional highlighting isn’t significantly superior” (Few, 2010).
-                </p>
-                <p>
-                Development of a new web-based visualization framework provided an opportunity to explore this design space. The contributions of this study are a set of general design principles for proportional highlighting and specific design patterns for visualizations used in business applications. Design patterns include the line plot and box plot described by Few (2016) as <a href="https://www.perceptualedge.com/blog/?p=2258">outstanding problems</a>.
+                Few wrote one of the best <a href="https://www.perceptualedge.com/articles/visual_business_intelligence/coordinated_highlighting_in_context.pdf">explanations</a> of proportional highlighting, suggested design patterns, and argued strongly for the technique: “It’s hard to imagine a situation when proportional highlighting isn’t significantly superior” (Few, 2010).
                 </p>
             </div>
             
@@ -84,7 +89,10 @@ const App = () => {
                 Finally, users presumably do proportional highlighting because they are interested in proportions. As a secondary interest, statistics should be available but not obtrusive, consistent with Shneiderman’s principle of “Details on Demand” (Shneiderman, 1996).
                 </p>
                 <p>
-                For all these reasons, the design patterns in this study highlight the proportion of selected rows, and present statistics for selected rows and all rows in hover tips. This combination of highlighting and hover tips enables users to estimate proportions quickly and view precise statistics as needed.
+                For all these reasons, the design patterns in this study highlight the proportion of selected rows, and present statistics for selected rows and all rows in hover tips. This combination of highlighting and hover tips enables users to estimate proportions quickly and view precise statistics as needed, as shown in the example below.
+                </p>
+                <p className="center">
+                    <img title="Proportional Highlighting and Hover Tips" alt="Proportional Highlighting and Hover Tips" src={fig02} className="border"/>
                 </p>
                 <h3>Design Patterns</h3>
                 <p>
