@@ -39,7 +39,7 @@ const App = () => {
                 <a href="http://www.perceptualedge.com/">Stephen Few</a> wrote one of the best <a href="https://www.perceptualedge.com/articles/visual_business_intelligence/coordinated_highlighting_in_context.pdf">explanations</a> of proportional highlighting, suggested design patterns, and argued strongly for the technique: “It’s hard to imagine a situation when proportional highlighting isn’t significantly superior” (Few, 2010).
                 </p>
                 <p>
-                Development of a new web-based visualization framework provided an opportunity to explore this design space. The contributions of this study are a set of general design principles for proportional highlighting and specific design patterns for visualizations used in business applications. Design patterns include line plot and box plot described by Few (2016) as <a href="https://www.perceptualedge.com/blog/?p=2258">outstanding problems</a>.
+                Development of a new web-based visualization framework provided an opportunity to explore this design space. The contributions of this study are a set of general design principles for proportional highlighting and specific design patterns for visualizations used in business applications. Design patterns include the line plot and box plot described by Few (2016) as <a href="https://www.perceptualedge.com/blog/?p=2258">outstanding problems</a>.
                 </p>
             </div>
             
@@ -62,7 +62,7 @@ const App = () => {
                 There are many ways to highlight marks, using hue, saturation, value, transparency, blur, size, position, motion, and halo effects. This study describes multiple highlighting modes, but limits its use of color to darkening the selected area.
                 </p>
                 <p>
-                That is sufficient to illustrate these design patterns, but color affords many other highlighting modes. JMP's highlighting modes include brightening the existing color, dimming the non-highlighted area, or using a designated highlighting color (JMP, 2024). MANET and Mondrian highlight consistently in red, a color that naturally focuses the user's attention (Unwin et. al., 1996; Theus and Urbanek, 2009).
+                That is sufficient to illustrate these design patterns, but color affords many other highlighting modes. JMP's highlighting modes include brightening the existing color, dimming the non-highlighted area, or using a designated highlighting color (JMP, 2024). MANET and Mondrian highlight consistently in red, a color that naturally focuses the user's attention (Unwin et al., 1996; Theus and Urbanek, 2009).
                 </p>
                 <p>
                 No single highlighting mode is superior in all cases, so it’s best to provide multiple modes and give the user their choice.
@@ -276,7 +276,7 @@ const App = () => {
                 Box plots mix together marks of different shapes. Box plots have many variations; this study uses Tukey’s original design of boxes, whiskers, and outliers (Tukey, 1977).
                 </p>
                 <p>
-                Visualization systems rarely support proportional highlighting in box plots. MANET and Mondrian recalculate the quartiles for the selected data and draw a second box plot on top of the first (Unwin et. al., 1996; Theus and Urbanek, 2009). That is useful information, but it is not a proportion.
+                Visualization systems rarely support proportional highlighting in box plots. MANET and Mondrian recalculate the quartiles for the selected data and draw a second box plot on top of the first (Unwin et al., 1996; Theus and Urbanek, 2009). That is useful information, but it is not a proportion.
                 </p>
                 <p>
                 By definition, the boxes and whiskers display data — specifically, all the data that are not outliers. Therefore, a proportion of this data can be highlighted.
@@ -322,13 +322,13 @@ const App = () => {
                     <li>Few, S. (2016), “Information Visualization Research Projects That Would Benefit Practitioners”. Perceptual Edge. <a href="https://www.perceptualedge.com/blog/?p=2258">https://www.perceptualedge.com/blog/?p=2258</a>.</li><br/>
                     <li>JMP Statistical Discovery LLC (2024). Changing the Selection Mode of Markers. <a href="https://www.jmp.com/support/help/en/18.1/index.shtml#page/jmp/change-the-selection-mode-of-markers.shtml">https://www.jmp.com/support/help/en/18.1/index.shtml#page/jmp/change-the-selection-mode-of-markers.shtml</a>.</li><br/>
                     <li>McDonald, J. (1982), Interactive Graphics for Data Analysis. PhD thesis, Stanford University.</li><br/>
-                    <li>Newton, C. (1978), “Graphics: from alpha to omega in data analysis”, in P. C. C. Wand (Ed.), Graphical Representation of Multivariate Data, New York, NY: Academic Press, 59–92.</li><br/>
+                    <li>Newton, C. (1978), “Graphics: from alpha to omega in data analysis”, in P. C. C. Wang (Ed.), Graphical Representation of Multivariate Data, New York, NY: Academic Press, 59–92.</li><br/>
                     <li>Shneiderman, B. (1996). The Eyes Have It: A Task by Data Type Taxonomy for Information Visualizations. In: Proceedings of the 1996 IEEE Symposium on Visual Languages, Boulder, CO, 336-343. Washington, DC: IEEE Computer Society.</li><br/>
                     <li>Stuetzle, W. (1987), “Plot windows”, Journal of the American Statistical Association, 82, 466-475.</li><br/>
                     <li>Theus, M. and Urbanek, S. (2009). Interactive Graphics for Data Analysis. Boca Raton, FL: CRC Press, 18-37, 70-78.</li><br/>
                     <li>Tukey, J. (1977), Exploratory Data Analysis, Reading, MA: Addison-Wesley, 39-42.</li><br/>
-                    <li>Tufte, E. (1983), The Visual Display of Quantitative Information, Cheshire, CN: Graphics Press, 178.</li><br/>
-                    <li>Unwin, A., Hawkins, G., Hofmann, H., et al (1996). Interactive Graphics for Data Sets with Missing Values: MANET. Journal of Computational and Graphical Statistics; 5, 2: 113-122.</li><br/>
+                    <li>Tufte, E. (1983), The Visual Display of Quantitative Information, Cheshire, CT: Graphics Press, 178.</li><br/>
+                    <li>Unwin, A., Hawkins, G., Hofmann, H., et al. (1996). Interactive Graphics for Data Sets with Missing Values: MANET. Journal of Computational and Graphical Statistics; 5, 2: 113-122.</li><br/>
                 </ul>
             </div>
         </div>
